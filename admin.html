@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin — RuangAcara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
+<main class="sec wrap"><section id="gate" class="box" style="max-width:420px;margin:auto"><h2>Masuk Admin</h2><p class="notice">Login demo saja (kata sandi: <b>admin123</b>). Tidak aman untuk produksi.</p>
+<form id="login"><label>Kata sandi<input id="pw" type="password" required></label><br><button class="btn">Masuk</button></form></section>
+<section id="app" hidden><div class="row" style="justify-content:space-between;margin-bottom:16px"><h1 style="font-size:2rem">Dashboard Admin</h1><div class="row"><button class="btn out sm" id="reset">Reset Data Demo</button><button class="btn out sm" id="logout">Keluar</button></div></div>
+<div class="stats" id="stats"></div><div class="tabs"><button class="btn sm" data-tab="v" aria-pressed="true">Vendor</button><button class="btn sm" data-tab="b" aria-pressed="false">Booking</button></div>
+<div id="pv"><button class="btn acc sm" id="addV" style="margin-bottom:12px">+ Tambah Vendor</button><div class="tw"><table><thead><tr><th>Nama</th><th>Kategori</th><th>Lokasi</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="vt"></tbody></table></div></div>
+<div id="pb" hidden><div class="tw"><table><thead><tr><th>ID</th><th>Pelanggan</th><th>Vendor</th><th>Tanggal</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="bt"></tbody></table></div></div></section></main>
+<dialog id="vd"><form id="vf" class="f" novalidate><h2 class="full" id="vtitle"></h2><input type="hidden" name="id_">
+<label>Nama usaha<input name="name" required></label><label>Pemilik<input name="owner" required></label><label>Email<input name="email" type="email" required></label><label>Telepon<input name="phone" type="tel" required></label>
+<label>Kategori<select name="cat" required></select></label><label>Lokasi<input name="loc" required></label><label>Harga mulai (Rp)<input name="price" type="number" min="1" required></label><label>Status<select name="status"></select></label>
+<label class="full">Deskripsi<textarea name="desc" rows="3" required></textarea></label><div class="row full"><button class="btn">Simpan</button><button type="button" class="btn out" data-close>Batal</button></div></form></dialog>
+<dialog id="bd"><div id="bdc"></div><br><button class="btn out" data-close>Tutup</button></dialog>
+<script src="js/data.js"></script><script src="js/storage.js"></script><script src="js/main.js"></script><script src="js/admin.js"></script></body></html>
